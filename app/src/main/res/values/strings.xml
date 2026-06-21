@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">StudentProfile</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_about">About</string>
+    <string name="welcome_title">Welcome!</string>
+    <string name="welcome_message">This is the Student Profile App.\nUse the buttons above to navigate between sections.</string>
+    <string name="profile_title">Student Registration</string>
+    <string name="hint_name">Enter full name</string>
+    <string name="hint_email">Enter email address</string>
+    <string name="hint_roll">Enter roll number</string>
+    <string name="label_gender">Select Gender:</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="agree_terms">I agree to the terms and conditions</string>
+    <string name="btn_submit">Submit</string>
+    <string name="about_title">About This App</string>
+    <string name="about_text">Student Profile App v1.0\n\nBuilt as part of the Mobile Application Development course.\n\nThis app demonstrates the use of Android Fragments, including static and dynamic fragment management using FragmentManager and FragmentTransaction.\n\nDeveloped using Android Studio with Java.</string>
+
+</resources>
